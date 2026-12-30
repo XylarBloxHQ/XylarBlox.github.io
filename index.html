@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" class="compact">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>XylarBlox: Play Roblox and Roblox Studio on Linux</title>
+<meta name="description" content="Play Roblox on Linux with XylarBlox, a free, open source launcher for Roblox and Roblox Studio. Works on Fedora, Arch, Ubuntu, Linux Mint and more.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#cfcfcf">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" href="./llms.txt" title="XylarBlox in plain text">
+<!--seo-->
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip" href="#install">Skip to install</a>
+
+<header class="bar" id="bar">
+  <a class="home" href="#top" aria-label="XylarBlox, back to top"><span data-mark></span><b>XylarBlox</b></a>
+  <button id="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+  <nav id="navigation" aria-label="Main">
+    <a href="#themes">Themes</a>
+    <a href="#performance">Performance</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#features">Features</a>
+    <a href="https://github.com/XylarBloxHQ/XylarBlox">GitHub</a>
+  </nav>
+  <a class="get" href="#install">Install</a>
+</header>
+
+<main id="top">
+  <section class="journey" id="journey" data-ink="dark">
+    <div class="stage">
+      <p class="wordmark" aria-hidden="true"><span>XylarBlox</span></p>
+      <canvas id="canvas" aria-hidden="true"></canvas>
+      <div class="fallback" aria-hidden="true" data-mark></div>
+
+      <div class="hero" id="hero">
+        <h1>Roblox and Roblox Studio on Linux.</h1>
+        <p>With a launcher you’ll want to look at. It installs Roblox, keeps it up to date and runs it. You press one button and play.</p>
+        <div class="actions">
+          <a class="button solid" href="#install">Install XylarBlox</a>
+          <a class="button line" href="https://github.com/XylarBloxHQ/XylarBlox">Source on GitHub</a>
+        </div>
+      </div>
+
+      <div class="themes" id="themes-ui">
+        <div class="picker">
+          <h2>Seven looks. Pick one.</h2>
+          <div class="names" id="names" role="radiogroup" aria-label="Launcher theme"></div>
+          <p id="about" aria-live="polite"></p>
+        </div>
+        <div class="launcher" role="group" aria-label="Preview of the XylarBlox launcher">
+          <div class="tabs" role="group" aria-label="Launcher page">
+            <button id="tab-roblox" aria-pressed="true">Roblox</button><button id="tab-studio" aria-pressed="false">Studio</button>
+          </div>
+          <div class="card">
+            <span data-mark></span>
+            <h3 id="app-name">XylarBlox</h3>
+            <p id="app-state">Roblox isn’t on this computer yet</p>
+            <a class="play" href="#install"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5v8.6M4.2 6.8 8 10.6l3.8-3.8M2.5 14h11" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span id="app-action">Get Roblox</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <span class="anchor" id="themes"></span>
+  </section>
+
+  <section class="next" id="whats-next" data-ink="light">
+    <div class="wrap">
+      <div class="next-intro">
+        <p class="eyebrow">A look at the next release</p>
+        <h2>More ways to make it yours.</h2>
+        <p>The seven drawn themes above are already in the launcher. These nine video themes are coming to Linux in the next release. They download when you select one, and pause while you play.</p>
+      </div>
+      <div class="next-layout">
+        <div class="video-panel">
+          <div class="video-panel-head"><span>App theme / Video</span><span>01 — 09</span></div>
+          <div class="video-theme-list" id="video-theme-list"></div>
+          <div class="own-video"><span class="own-plus" aria-hidden="true">+</span><div><h3>Your own video</h3><p>Choose an MP4, WebM or MKV, give it a name and keep it locally.</p></div></div>
+        </div>
+        <div class="next-tools">
+          <p class="eyebrow">Also in development</p>
+          <h3>Keep your setup running.</h3>
+          <div class="upcoming-list" id="upcoming-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="perf" id="performance" data-ink="light">
+    <div class="wrap">
+      <div class="lead">
+        <h2>We publish the results we lose, too.</h2>
+        <p>Every frame of an 8-second match at a 60 FPS cap, in milliseconds. Flat is smooth, spikes are stutter. Against Sober, XylarBlox has the steadier worst moments.</p>
+      </div>
+    </div>
+    <div class="traces" id="traces"></div>
+    <div class="wrap">
+      <div class="results" id="results"></div>
+      <p class="note">Measured by the XylarBlox team on 27 December 2026: one laptop (AMD Ryzen 7 5825U, built-in graphics, 14 GB of usable memory, CachyOS), one game (Flex Your FPS, 1920 × 1080), a few short matches. The Sober matches used the lowest graphics and a XylarBlox test build with two improvements that weren’t released yet. The Quadra matches used each app’s defaults, so don’t compare the two groups. <a href="https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/performance.md">Read the method and every match</a></p>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy" data-ink="dark">
+    <div class="wrap">
+      <div class="lead">
+        <h2>Decide what Roblox gets to see.</h2>
+        <p>Roblox can normally read your whole disk. These optional Rosemary privacy controls are shown as an interactive preview. Toggling them here does not change your launcher settings. Android supports a different set of controls.</p>
+      </div>
+      <div class="ledger" id="ledger"></div>
+      <p class="more">Also in there: ask before a website opens Roblox, block any address you choose, lock XylarBlox’s folders from other accounts, and sign out after every session.</p>
+    </div>
+  </section>
+
+  <section class="studio" data-ink="light">
+    <span class="giant" data-mark></span>
+    <div class="wrap">
+      <h2>Studio comes with it.</h2>
+      <p>Roblox Studio is installed and updated by the same launcher. Open a place file from your file manager and start building.</p>
+    </div>
+  </section>
+
+  <section class="features" id="features" data-ink="light">
+    <div class="wrap" id="feature-groups"></div>
+  </section>
+
+  <section class="faq" id="faq" data-ink="dark">
+    <div class="wrap">
+      <h2>Roblox on Linux, answered.</h2>
+      <div id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="install" id="install" data-ink="dark">
+    <div class="wrap">
+      <div class="lead">
+        <h2>Install it, then press Get Roblox.</h2>
+        <p>Download the file for your system from the latest release. All of them are for x86-64.</p>
+      </div>
+      <div class="chooser">
+        <div class="systems" id="systems" role="tablist" aria-label="Your system" aria-orientation="vertical"></div>
+        <div class="panel" id="panel" role="tabpanel" tabindex="-1">
+          <p id="panel-text"></p>
+          <div class="command"><code id="command"></code><button id="copy" aria-live="polite">Copy</button></div>
+          <a class="button solid" id="download" href="https://github.com/XylarBloxHQ/XylarBlox/releases/latest"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer data-ink="light">
+  <div class="wrap">
+    <div class="cols">
+      <p class="join">Stuck, curious, or got different numbers? <a href="https://discord.gg/CQ6Et3Kws7">Come to the Discord</a></p>
+      <ul>
+        <li><a href="#faq">Questions</a></li>
+        <li><a href="https://github.com/XylarBloxHQ/XylarBlox">Source code</a></li>
+        <li><a href="https://github.com/XylarBloxHQ/XylarBlox/releases/latest">Latest release</a></li>
+        <li><a href="https://github.com/XylarBloxHQ/XylarBlox/issues">Report a bug</a></li>
+        <li><a href="https://github.com/XylarBloxHQ/XylarBlox/blob/main/CONTRIBUTING.md">Contribute</a></li>
+      </ul>
+      <ul>
+        <li>Built on <a href="https://github.com/QuadraHQ/Quadra">Quadra</a></li>
+        <li>Runs Roblox through <a href="https://github.com/microlift/rosemary">Rosemary</a> or <a href="https://github.com/XylarBloxHQ/XylarBlox-Android">XylarBlox Android</a></li>
+        <li>Made with <a href="https://gtk.org">GTK</a> and <a href="https://gnome.pages.gitlab.gnome.org/libadwaita/">libadwaita</a></li>
+        <li>The app is <a href="https://github.com/XylarBloxHQ/XylarBlox/blob/main/LICENSE">GPL-3.0</a>, its Quadra parts are <a href="https://github.com/XylarBloxHQ/XylarBlox/blob/main/LICENSE-QUADRA">MIT</a></li>
+      </ul>
+    </div>
+    <p class="legal">XylarBlox isn’t affiliated with or endorsed by Roblox Corporation.</p>
+  </div>
+  <p class="wordmark" aria-hidden="true"><span>XylarBlox</span></p>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
