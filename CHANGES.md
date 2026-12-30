@@ -4,7 +4,7 @@ The original visual identity and desktop 3D scene are retained. Mobile, reduced-
 
 Mobile navigation supports closing with Escape and closes after choosing a link. Install controls remain keyboard accessible. Privacy controls are explicitly labelled as a preview of Rosemary settings.
 
-Build with pnpm install and pnpm run build. Upload the contents of dist to a static host. Nothing has been published. The existing domain and release links are retained.
+Build with pnpm install and pnpm run build. The source is on `main` and the built site is on `gh-pages`. Release links are retained.
 
 Chromium checks passed at widths 320, 390, 768 and 1440 with no page errors or horizontal overflow. Theme and distribution selection and navigation were exercised. A desktop WebGL smoke test also passed. Physical iOS and Android devices were not tested.
 

@@ -3,9 +3,9 @@
 The site for [XylarBlox](https://github.com/XylarBloxHQ/XylarBlox), a launcher for Roblox and Roblox Studio on Linux.
 
 ```sh
-npm install
-npm run dev      # local server with live reload
-npm run build    # static site in dist/
+pnpm install --frozen-lockfile
+pnpm run dev
+pnpm run build
 ```
 
 `dist/` uses relative paths, so it can be hosted anywhere static, at a domain root or in a subfolder.
@@ -25,6 +25,10 @@ npm run build    # static site in dist/
 When XylarBlox's `docs/performance.md` changes, update `RESULTS` and `FAQ` in `src/content.js`, `src/frames.js` and the note in `index.html`.
 
 The page follows the system's reduced motion setting and shows a flat version without WebGL.
+
+## Publishing
+
+GitHub Pages serves the built files from the `gh-pages` branch at [the project URL](https://xylarbloxhq.github.io/XylarBlox.github.io/). The source is on `main`. After changing the source, run `pnpm run build`, copy the contents of `dist/` to a clean checkout of `gh-pages`, keep `.nojekyll`, then commit and push that branch. GitHub Pages deploys the branch automatically. The site does not use a custom domain.
 
 ## Fonts
 
