@@ -1,0 +1,159 @@
+# XylarBlox
+
+> XylarBlox is a free, open source launcher that installs, updates and runs Roblox and Roblox Studio on Linux.
+
+XylarBlox offers the macOS version of Roblox through Rosemary and an Android runtime on Linux. It isn't affiliated with or endorsed by Roblox Corporation.
+
+## Links
+
+- [Website](https://xylarbloxhq.github.io/XylarBlox.github.io/)
+- [Source code](https://github.com/XylarBloxHQ/XylarBlox)
+- [Downloads](https://github.com/XylarBloxHQ/XylarBlox/releases/latest)
+- [Benchmarks and method](https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/performance.md)
+- [Building from source](https://github.com/XylarBloxHQ/XylarBlox/blob/main/docs/building.md)
+- [Discord](https://discord.gg/CQ6Et3Kws7)
+
+## Install
+
+Download the file for the system from the latest release, run the command, then open XylarBlox and press Get Roblox.
+
+### Fedora
+
+Fedora 44 or newer.
+
+```sh
+sudo dnf install ./XylarBlox-v*-x86_64.rpm
+```
+
+### Arch, CachyOS, Manjaro
+
+Also EndeavourOS and other Arch-based systems.
+
+```sh
+sudo pacman -U ./XylarBlox-v*-x86_64.pkg.tar.zst
+```
+
+### Ubuntu, Mint, others
+
+An AppImage for Ubuntu 22.04 or newer, Linux Mint 21 or newer and most other distributions.
+
+```sh
+chmod +x XylarBlox-v*.AppImage
+./XylarBlox-v*.AppImage
+```
+
+### Nix
+
+Runs straight from the repository.
+
+```sh
+nix run github:XylarBloxHQ/XylarBlox
+```
+
+### Gentoo
+
+Compiles XylarBlox and Rosemary for your own processor.
+
+```sh
+git clone https://github.com/XylarBloxHQ/XylarBlox && cd XylarBlox
+sudo ./build/gentoo/compile-everything.sh
+```
+
+## Features
+
+### Play
+
+- Browser links: Press Play on the Roblox website and the game opens through XylarBlox.
+- Two Roblox runtimes: Choose the macOS client through Rosemary or the Android client on Linux.
+- Game search: Find an experience, paste its link or return to one you played recently.
+- Recent servers: Go back to a server you were in with one click.
+- Accounts and controllers: Keep separate sign-ins and tune controller deadzones on Linux.
+- VR: Works through OpenXR.
+- Discord and tray: Discord status, a playtime counter and a system tray icon.
+
+### Tune
+
+- Two presets: Ultra Performance keeps lights and shadows. Low-end PC drops both quality and shadows for weak laptops.
+- Automatic renderer: OpenGL on older built-in AMD graphics, Metal through Vulkan elsewhere.
+- Gamescope with FSR: Roblox draws fewer pixels and still fills the screen.
+- FastFlags editor: It knows which flags Roblox allows.
+- Frame control: FPS cap, frame pacing and graphics card selection.
+- Motion blur: Optional Gamescope effect for Rosemary and Android on X11 or Wayland.
+- Power and overlays: Holds your PC’s fastest power profile while you play. Supports MangoHud and gamemode.
+
+### Make it yours
+
+- Custom assets: Swap in your own sounds, cursors, fonts and textures.
+- Video themes: Nine moving wallpapers and your own local MP4, WebM or MKV are planned for the next release on Linux.
+- Mods that fail safely: If a mod makes Roblox crash, it’s switched off automatically.
+
+### Privacy (all optional)
+
+- Hide my files from Roblox
+- Cut off desktop services
+- Stop telemetry
+- No memory dumps
+- Keep my clipboard private
+- Hide my computer’s name
+
+### Themes
+
+- Event Horizon: A black hole and its spinning disk.
+- Topo Drift: Contour lines of a landscape that keeps shifting.
+- White Sakura: A white tree over misty water, with falling petals.
+- Paper Tide: Layers of gray paper moving like waves.
+- Monochrome: Black and white, with lines that draw themselves in.
+- Mac Tahoe: Light glass over a gray grid.
+- Noctalia: Midnight blue with lilac accents.
+
+### Coming in the next release on Linux
+
+Nine video themes: Femme Soule, Marin Kitagawa, Weathering with You, 5 Centimeters per Second, Kyojuro Rengoku, Son Goku, Raphtalia, Doctor Doom, Mercedes SL65. Add your own local MP4, WebM or MKV.
+
+### In development
+
+- Runtime Manager: Install, update or restore a previous Rosemary or Android runtime.
+- Automatic Repair: Check installed files and download only the ones that need replacing.
+- Crash Analyzer: Read a plain-language explanation of a failed session and suggested fixes.
+- Session Report: See performance and resource statistics after a game.
+- Settings Backup: Export or import your local settings.
+- Close the launcher window: Optionally close XylarBlox while Roblox keeps running.
+
+## Benchmarks
+
+Measured by the XylarBlox team on 27 December 2026 with one laptop (AMD Ryzen 7 5825U) and one game. The Sober and Quadra tests used different graphics settings, so they can't be compared with each other. The Sober tests used a XylarBlox test build with two improvements that weren't released yet.
+
+- 36% faster than Quadra. Average FPS without a cap: XylarBlox 124, Quadra 91
+- Steadier than Sober at 60 FPS. 1% low FPS, where higher is smoother: XylarBlox 46, Sober 37
+- Sober is still faster without a cap. Average FPS without a cap: XylarBlox 150, Sober 172
+- Sober uses less memory. Memory at a 60 FPS cap, where lower is better: XylarBlox 1.6 GB, Sober 0.9 GB
+
+## Questions
+
+### How do I play Roblox on Linux?
+
+Install XylarBlox with the file for your distribution, open it and press Get Roblox. It downloads Roblox, keeps it up to date and starts it. Links from the Roblox website open in it too.
+
+### Does Roblox Studio work on Linux?
+
+Yes, through XylarBlox. It installs and updates Roblox Studio as well as the player, and opens place files from your file manager.
+
+### Which Linux distributions does it support?
+
+Fedora 44 or newer, Arch, CachyOS, EndeavourOS, Manjaro, Ubuntu 22.04 or newer, Linux Mint 21 or newer, Nix and Gentoo. An AppImage covers most others. The downloads are for x86-64.
+
+### How does XylarBlox run Roblox?
+
+On Linux, XylarBlox offers the macOS client through Rosemary and an Android runtime. Roblox Studio uses Rosemary.
+
+### What is the difference between XylarBlox and Sober?
+
+Sober runs the Android version of Roblox. XylarBlox offers Android and a macOS client through Rosemary. In one limited test of the macOS runtime, XylarBlox was steadier at a 60 FPS cap (46 against 37 FPS in the slowest 1% of frames). Sober was faster without a cap (172 against 150 FPS) and used less memory (0.9 against 1.6 GB). These figures do not measure XylarBlox Android.
+
+### Is XylarBlox free and open source?
+
+Yes. The source code is on GitHub under GPL-3.0, and the parts that come from Quadra are under MIT.
+
+### Is XylarBlox made by Roblox?
+
+No. It isn’t affiliated with or endorsed by Roblox Corporation.
